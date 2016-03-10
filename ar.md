@@ -31,11 +31,11 @@ delay(100);
 
 }
 
-void ledDistance() {
+`void ledDistance() {`
 
-digitalWrite(ledgreen,LOW);
-digitalWrite(ledyellow,LOW);
-digitalWrite(ledred,LOW);
+`digitalWrite(ledgreen,LOW);`
+`digitalWrite(ledyellow,LOW);`
+`digitalWrite(ledred,LOW);`
 
 if (distanceCM > 50) {
 digitalWrite(ledgreen,HIGH);

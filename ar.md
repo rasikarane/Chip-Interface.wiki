@@ -1,12 +1,12 @@
 #include "Ultrasonic.h"
 
-Ultrasonic ultrasonic (6,7);
+    Ultrasonic ultrasonic (6,7);
 
-const int ledgreen = 13;
-const int ledyellow = 12;
-const int ledred = 11;
-long microsec = 0;
-float distanceCM = 0;
+    const int ledgreen = 13;
+    const int ledyellow = 12;
+    const int ledred = 11;
+    long microsec = 0;
+    float distanceCM = 0;
 
 int notes[] = {300, 600};
 

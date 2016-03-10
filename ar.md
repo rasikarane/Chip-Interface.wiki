@@ -11,7 +11,7 @@
 
 int notes[] = {300, 600};
 
-void setup () {
+`void setup () {`
 Serial.begin(9600); 
 
 pinMode(ledgreen,OUTPUT); 

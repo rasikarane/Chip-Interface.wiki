@@ -1,1 +1,1 @@
-Welcome to the Chip-Interface wiki!
+ECE 387 Midterm Project - Chip Interface

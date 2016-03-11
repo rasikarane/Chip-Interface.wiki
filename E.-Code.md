@@ -58,5 +58,5 @@ The code that is uses for the project is given below:
 
 To make this code work, I used a library file and a supplementary file. The library file is used to synchronize and connect the HC-SR04 Ultrasonic sensor with the Arduino. The supplementary file contains the conversion formulae to convert the return time to distance measured in centimeter or inches by writing on the Trigger Input pin and reading the Echo Output pin of the sensor module. The codes are linked below:
 
-Library: [ObjDet.h](https://raw.githubusercontent.com/rasikarane/Chip-Interface/master/ObjDet.h)
+Library: [ObjDet.h](https://raw.githubusercontent.com/rasikarane/Chip-Interface/master/ObjDet.h)    
 Supplementary: [ObjDet.cpp](https://raw.githubusercontent.com/rasikarane/Chip-Interface/master/ObjDet.cpp)

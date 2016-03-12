@@ -62,6 +62,6 @@ Library: [ObjDet.h](https://raw.githubusercontent.com/rasikarane/Chip-Interface/
 Supplementary: [ObjDet.cpp](https://raw.githubusercontent.com/rasikarane/Chip-Interface/master/ObjDet.cpp)
 
 The two files linked above are the files that I edited from reference code that I used. I had to make these changes in order to make these files work for my project for object detection whereas the original library was designed to find standard deviation. The original code are linked below:
-Original Library:
-Original Supplementary:
+Original Library: [Ultrasonic.h](https://raw.githubusercontent.com/rasikarane/Chip-Interface/master/Ultrasonic.h)    
+Original Supplementary: [Ultrasonic.cpp](https://raw.githubusercontent.com/rasikarane/Chip-Interface/master/Ultrasonic.cpp)    
 

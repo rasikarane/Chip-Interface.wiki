@@ -12,5 +12,5 @@ The data sheet of the module is attached to this link. The specification of the 
 
 ![](https://raw.githubusercontent.com/rasikarane/Chip-Interface/master/ArduinoUNO.jpg)
 
-    Given below are the specifications of Arduino UNO:
+Given below are the specifications of Arduino UNO:
 

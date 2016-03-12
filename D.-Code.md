@@ -65,7 +65,7 @@ The two files linked above are the files that I edited from reference code that 
 Original Library: [Ultrasonic.h](https://raw.githubusercontent.com/rasikarane/Chip-Interface/master/Ultrasonic.h)    
 Original Supplementary: [Ultrasonic.cpp](https://raw.githubusercontent.com/rasikarane/Chip-Interface/master/Ultrasonic.cpp)    
 
-Other codes that I referred are attached below:
+Other codes that I referred are attached below:    
 [Ultrasonic Demo](https://raw.githubusercontent.com/rasikarane/Chip-Interface/master/UltrasonicDemo.pde)    
 [Ultrasonic Standard Deviation](https://raw.githubusercontent.com/rasikarane/Chip-Interface/master/UltrasonicStdDev.pde)    
 [Obstacle Sensor](http://www.buildcircuit.com/obstacle-sensor-using-arduino-and-hcsr04/)    

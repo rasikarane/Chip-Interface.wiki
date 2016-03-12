@@ -14,3 +14,7 @@ The following is the demo link for the project:
 
 [Object Detection using HC-SR04 Ultrasonic Sensor](https://www.youtube.com/watch?v=iVTQ2qvhrl0)
 
+
+**Value Added**
+
+There are two value added elements that I integrated to the reference examples. First is that I edited the library file and supplementary file for detecting objects and give the required data for it. The original code titled Ultrasonic.h and ultrasonic.cpp  and my code titled ObjDet.h and ObjDet.cpp can be found on the code page. Secondly, I added buzzer and programmed it to output two tones which will work as warning tone and danger tone in my final project.

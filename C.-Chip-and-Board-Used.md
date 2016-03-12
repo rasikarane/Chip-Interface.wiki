@@ -4,7 +4,8 @@
 ![](https://raw.githubusercontent.com/rasikarane/Chip-Interface/master/HC-SR04.jpg)
 
 The chip consist of 4 pins, namely Vcc, Trig, Echo and GND. The working of the chip is simple. It basically is a transmitter receiver module the used ultrasonic pulses to detect obstacles in its pathway. The transmitter emits pulses which bounces back in presence of obstacle. The receiver senses the reflected pulses and calculates the return time.    
-The data sheet of the module is attached to this link. The specification of the ultrasonic sensor module are give below:
+The of [data sheet](https://github.com/rasikarane/Chip-Interface/raw/master/HC-SR04%20Ultrasonic%20Module.pdf) the module is attached to this link. The specification of the ultrasonic sensor module are give below:
+![](https://raw.githubusercontent.com/rasikarane/Chip-Interface/master/UTS%20Spec.png)
 
 
 **Arduino UNO**    
@@ -14,3 +15,4 @@ The data sheet of the module is attached to this link. The specification of the 
 
 Given below are the specifications of Arduino UNO:
 
+![](https://raw.githubusercontent.com/rasikarane/Chip-Interface/master/Arduino%20Spec.png)

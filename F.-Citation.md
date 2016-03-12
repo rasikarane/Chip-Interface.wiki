@@ -1,4 +1,3 @@
-**Citation**    
 
 References and Code    
 
